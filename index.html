@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bailo's Shop Sales Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="dashboard">
+    <!-- SideBar -->
+    <div class="sidebar">
+      <div class="shop-name">
+        <h2>Bailo's Shop</h2>
+      </div>
+
+      <nav class="nav-menu">
+        <a href="#overview" class="active">Overview</a>
+        <a href="#transactions">Transactions</a>
+        <a href="#activity">Recent Activity</a>
+      </nav>
+     
+    </div>
+
+    <!-- Main Area -->
+    <div class="main-area">
+      <header class="dashboard-header">
+        <h1>Bailo's Shop Dashboard</h1>
+        <div class="user-info">
+          <span>Admin: Bailo</span>
+        </div>
+      </header>
+
+      <main class="content">
+        <section id="overview" class="kpi-grid">
+          <div class="kpi-card">
+            <p class="kpi-label">Sales</p>
+            <h3>D 14,500</h3>
+          </div>
+
+          <div class="kpi-card">
+            <p class="kpi-label">Mobile Money</p>
+            <h3>D 9,800</h3>
+          </div>
+
+          <div class="kpi-card">
+            <p class="kpi-label">Completed Orders</p>
+            <h3>28</h3>
+          </div>
+
+          <div class="kpi-card">
+            <p class="kpi-label">Active Customers</p>
+            <h3>19</h3>
+          </div>
+        </section>
+      
+        <div class="bottom-grid">
+          <section id="transactions" class="panel">
+            <h2>Recent Transactions</h2>
+            <div class="transactions-table">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Order ID</th>
+                    <th>Customer</th>
+                    <th>Method</th>
+                    <th>Amount</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>001</td>
+                    <td>Fatou Ceesay</td>
+                    <td>Wave</td>
+                    <td>D 1,250</td>
+                    <td><span class="badge paid">Paid</span></td>
+                  </tr>
+                  <tr>
+                    <td>002</td>
+                    <td>Ebrima Touray</td>
+                    <td>AfriMoney</td>
+                    <td>D 800</td>
+                    <td><span class="badge paid">Paid</span></td>
+                  </tr>
+                  <tr>
+                    <td>003</td>
+                    <td>Mariama Njie</td>
+                    <td>QMoney</td>
+                    <td>D 2,100</td>
+                    <td><span class="badge pending">Pending</span></td>
+                  </tr>
+                  <tr>
+                    <td>004</td>
+                    <td>Ousman Sillah</td>
+                    <td>Cash</td>
+                    <td>D 650</td>
+                    <td><span class="badge paid">Paid</span></td>
+                  </tr>
+                  <tr>
+                    <td>005</td>
+                    <td>Awa Camara</td>
+                    <td>Wave</td>
+                    <td>D 1,500</td>
+                    <td><span class="badge paid">Paid</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+          
+          <section id="activity" class="panel">
+            <h2>Recent Activity</h2>
+            <ul class="activity-list">
+              <li class="activity-item">
+                <div>
+                  <strong>Wave payment received</strong>
+                  <p>Order 005 from Awa Camara</p>
+                </div>
+                <span class="time">10m ago</span>
+              </li>
+              <li class="activity-item">
+                <div>
+                  <strong>New stock added</strong>
+                  <p>20 units added to inventory</p>
+                </div>
+                <span class="time">45m ago</span>
+              </li>
+              <li class="activity-item">
+                <div>
+                  <strong>Pending transfer</strong>
+                  <p>Order 003 awaiting confirmation</p>
+                </div>
+                <span class="time">2h ago</span>
+              </li>
+              <li class="activity-item">
+                <div>
+                  <strong>Daily settlement</strong>
+                  <p>Yesterday's balance cleared</p>
+                </div>
+                <span class="time">Yesterday</span>
+              </li>
+            </ul>
+          </section>
+        </div>
+      </main>
+
+      <footer id="summary" class="footer">
+        <p>Bailo's Shop Dashboard, &copy; 2026 All Rights Reserved</p>
+      </footer>
+    </div>
+  </div>
+
+</body>
+</html>
